@@ -22,7 +22,7 @@
     "data-gate": "python3 ml/data_gate.py"
   },
   "devDependencies": {
-    "concurrently": "^10.0.7"
+    "concurrently": "^10.1.0"
   },
   "engines": {
     "node": ">=22.13"
